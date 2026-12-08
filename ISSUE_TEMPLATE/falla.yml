@@ -1,0 +1,33 @@
+name: Falla
+description: Algo no funciona como debería.
+labels: ["tipo:falla"]
+body:
+  - type: markdown
+    attributes:
+      value: "Sin llaves, contraseñas ni datos de clientes (teléfonos, CLABE, RFC). Usa ejemplos inventados."
+  - type: textarea
+    id: hecho
+    attributes:
+      label: HECHO
+      description: Qué pasó, cuándo (fecha y hora CDMX) y dónde lo viste.
+    validations:
+      required: true
+  - type: textarea
+    id: efecto
+    attributes:
+      label: Efecto
+      description: A quién afecta y cuánto (pesos, horas, clientes). Vacío = desconocido.
+  - type: textarea
+    id: reproducir
+    attributes:
+      label: Cómo reproducir
+      description: Pasos para verlo de nuevo, con datos inventados.
+  - type: textarea
+    id: pide
+    attributes:
+      label: Qué se pide
+  - type: textarea
+    id: limites
+    attributes:
+      label: Límites
+      description: Qué NO se debe tocar o hacer.
