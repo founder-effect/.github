@@ -1,0 +1,30 @@
+name: Encargo
+description: Trabajo nuevo para el Hormiguero, Codex o Claude.
+labels: ["tipo:encargo"]
+body:
+  - type: textarea
+    id: objetivo
+    attributes:
+      label: Objetivo
+      description: Qué cifra o qué proceso cambia, de cuánto a cuánto y en qué plazo.
+    validations:
+      required: true
+  - type: textarea
+    id: tareas
+    attributes:
+      label: Tareas
+      description: Una comprobación por tarea (la prueba que debe fallar antes del código).
+  - type: textarea
+    id: aceptado
+    attributes:
+      label: Criterio de aceptado
+  - type: dropdown
+    id: riesgo
+    attributes:
+      label: Riesgo
+      options: [bajo, medio, alto]
+  - type: textarea
+    id: decision
+    attributes:
+      label: Decisión que lo respalda
+      description: DEC-NNN o «sí de Víctor DD/MM HH:MM».
